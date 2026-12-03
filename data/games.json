@@ -30416,5 +30416,2185 @@
     }
    }
   }
+ },
+ {
+  "match_id": "EUW1_8062646513",
+  "source": "api",
+  "start_utc": "2026-12-01T18:43:44.429000+00:00",
+  "duration_min": 28.85,
+  "win": true,
+  "patch": "16.23",
+  "sub": "BoostHazard",
+  "our": [
+   {
+    "role": "Top",
+    "champion": "TahmKench",
+    "player": "Durtyweedz",
+    "kills": 4,
+    "deaths": 6,
+    "assists": 6,
+    "cs": 167,
+    "gold": 10072,
+    "damage": 19272,
+    "vision": 15,
+    "first_blood": false
+   },
+   {
+    "role": "Jungle",
+    "champion": "Nocturne",
+    "player": "Kiskill",
+    "kills": 10,
+    "deaths": 4,
+    "assists": 10,
+    "cs": 198,
+    "gold": 13973,
+    "damage": 22242,
+    "vision": 59,
+    "first_blood": false
+   },
+   {
+    "role": "Mid",
+    "champion": "Galio",
+    "player": "Eoden974",
+    "kills": 8,
+    "deaths": 2,
+    "assists": 9,
+    "cs": 268,
+    "gold": 14462,
+    "damage": 30471,
+    "vision": 10,
+    "first_blood": false
+   },
+   {
+    "role": "ADC",
+    "champion": "Yunara",
+    "player": "BoostHazard",
+    "sub": true,
+    "kills": 11,
+    "deaths": 3,
+    "assists": 7,
+    "cs": 240,
+    "gold": 14980,
+    "damage": 25273,
+    "vision": 11,
+    "first_blood": false
+   },
+   {
+    "role": "Support",
+    "champion": "Lulu",
+    "player": "Andorian",
+    "kills": 0,
+    "deaths": 2,
+    "assists": 21,
+    "cs": 33,
+    "gold": 8739,
+    "damage": 6072,
+    "vision": 89,
+    "first_blood": false
+   }
+  ],
+  "enemy": [
+   {
+    "role": "Top",
+    "champion": "Trundle"
+   },
+   {
+    "role": "Jungle",
+    "champion": "Ekko"
+   },
+   {
+    "role": "Mid",
+    "champion": "Pantheon"
+   },
+   {
+    "role": "ADC",
+    "champion": "Caitlyn"
+   },
+   {
+    "role": "Support",
+    "champion": "Lux"
+   }
+  ],
+  "our_bans": [
+   "Pyke",
+   "Locke",
+   "Gwen",
+   "Graves",
+   "Yasuo"
+  ],
+  "enemy_bans": [
+   "Malzahar",
+   "Chogath",
+   "Kaisa",
+   "Vayne",
+   "Jax"
+  ],
+  "objectives": {
+   "first_blood": false,
+   "first_tower": false,
+   "first_dragon": true,
+   "dragons": [
+    2,
+    2
+   ],
+   "barons": [
+    1,
+    0
+   ],
+   "towers": [
+    7,
+    6
+   ],
+   "kills": [
+    33,
+    17
+   ]
+  },
+  "early": {
+   "10": {
+    "gold": -916,
+    "xp": -519,
+    "cs": -5,
+    "lanes": {
+     "Top": {
+      "gold": -1003,
+      "xp": -876,
+      "cs": -18
+     },
+     "Jungle": {
+      "gold": 589,
+      "xp": 177,
+      "cs": 2
+     },
+     "Mid": {
+      "gold": 747,
+      "xp": 936,
+      "cs": 26
+     },
+     "ADC": {
+      "gold": -660,
+      "xp": -440,
+      "cs": -13
+     },
+     "Support": {
+      "gold": -589,
+      "xp": -316,
+      "cs": -2
+     }
+    }
+   },
+   "15": {
+    "gold": 617,
+    "xp": 1038,
+    "cs": 18,
+    "lanes": {
+     "Top": {
+      "gold": -1460,
+      "xp": -841,
+      "cs": -15
+     },
+     "Jungle": {
+      "gold": 1067,
+      "xp": -21,
+      "cs": -4
+     },
+     "Mid": {
+      "gold": 1479,
+      "xp": 2578,
+      "cs": 50
+     },
+     "ADC": {
+      "gold": -246,
+      "xp": 92,
+      "cs": -9
+     },
+     "Support": {
+      "gold": -223,
+      "xp": -770,
+      "cs": -4
+     }
+    }
+   }
+  },
+  "ranks": {
+   "at": "2026-12-03T04:27:30+00:00",
+   "our": {
+    "Top": {
+     "flex": [
+      "DIAMOND",
+      "IV",
+      5,
+      51,
+      43
+     ],
+     "solo": [
+      "PLATINUM",
+      "III",
+      49,
+      16,
+      16
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      0,
+      423,
+      423
+     ],
+     "flex": [
+      "PLATINUM",
+      "II",
+      64,
+      174,
+      171
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      98,
+      190,
+      185
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      4,
+      100,
+      102
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "GOLD",
+      "I",
+      77,
+      16,
+      9
+     ],
+     "solo": [
+      "PLATINUM",
+      "IV",
+      0,
+      100,
+      104
+     ]
+    },
+    "Support": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      51,
+      85,
+      79
+     ],
+     "flex": [
+      "GOLD",
+      "IV",
+      63,
+      68,
+      80
+     ]
+    }
+   },
+   "enemy": {
+    "Top": {
+     "flex": [
+      "EMERALD",
+      "I",
+      20,
+      88,
+      72
+     ],
+     "solo": [
+      "DIAMOND",
+      "IV",
+      14,
+      554,
+      527
+     ]
+    },
+    "Jungle": {
+     "flex": [
+      "PLATINUM",
+      "II",
+      98,
+      97,
+      100
+     ],
+     "solo": [
+      "PLATINUM",
+      "IV",
+      54,
+      34,
+      39
+     ]
+    },
+    "Mid": {
+     "flex": [
+      "PLATINUM",
+      "I",
+      60,
+      48,
+      45
+     ],
+     "solo": [
+      "GOLD",
+      "I",
+      71,
+      47,
+      55
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "SILVER",
+      "III",
+      15,
+      61,
+      62
+     ]
+    },
+    "Support": {
+     "solo": [
+      "PLATINUM",
+      "I",
+      71,
+      30,
+      25
+     ],
+     "flex": [
+      "PLATINUM",
+      "IV",
+      0,
+      50,
+      54
+     ]
+    }
+   }
+  }
+ },
+ {
+  "match_id": "EUW1_8062675380",
+  "source": "api",
+  "start_utc": "2026-12-01T19:17:38.028000+00:00",
+  "duration_min": 24.98,
+  "win": false,
+  "patch": "16.23",
+  "sub": "BoostHazard",
+  "our": [
+   {
+    "role": "Top",
+    "champion": "DrMundo",
+    "player": "Durtyweedz",
+    "kills": 3,
+    "deaths": 4,
+    "assists": 7,
+    "cs": 197,
+    "gold": 10756,
+    "damage": 29557,
+    "vision": 9,
+    "first_blood": false
+   },
+   {
+    "role": "Jungle",
+    "champion": "Nocturne",
+    "player": "Kiskill",
+    "kills": 9,
+    "deaths": 8,
+    "assists": 5,
+    "cs": 165,
+    "gold": 12238,
+    "damage": 19233,
+    "vision": 26,
+    "first_blood": false
+   },
+   {
+    "role": "Mid",
+    "champion": "Malphite",
+    "player": "Eoden974",
+    "kills": 6,
+    "deaths": 5,
+    "assists": 3,
+    "cs": 154,
+    "gold": 9421,
+    "damage": 20761,
+    "vision": 6,
+    "first_blood": false
+   },
+   {
+    "role": "ADC",
+    "champion": "Jinx",
+    "player": "BoostHazard",
+    "sub": true,
+    "kills": 1,
+    "deaths": 6,
+    "assists": 1,
+    "cs": 121,
+    "gold": 7069,
+    "damage": 6499,
+    "vision": 10,
+    "first_blood": false
+   },
+   {
+    "role": "Support",
+    "champion": "Lulu",
+    "player": "Andorian",
+    "kills": 0,
+    "deaths": 7,
+    "assists": 5,
+    "cs": 21,
+    "gold": 5927,
+    "damage": 3215,
+    "vision": 59,
+    "first_blood": false
+   }
+  ],
+  "enemy": [
+   {
+    "role": "Top",
+    "champion": "Renekton"
+   },
+   {
+    "role": "Jungle",
+    "champion": "Jayce"
+   },
+   {
+    "role": "Mid",
+    "champion": "Azir"
+   },
+   {
+    "role": "ADC",
+    "champion": "Yunara"
+   },
+   {
+    "role": "Support",
+    "champion": "Soraka"
+   }
+  ],
+  "our_bans": [
+   "Locke",
+   "Pyke",
+   "Graves",
+   "Yasuo",
+   "Gwen"
+  ],
+  "enemy_bans": [
+   "Ezreal",
+   "Akali",
+   "Briar",
+   "Xerath",
+   "Illaoi"
+  ],
+  "objectives": {
+   "first_blood": false,
+   "first_tower": false,
+   "first_dragon": false,
+   "dragons": [
+    0,
+    3
+   ],
+   "barons": [
+    0,
+    0
+   ],
+   "towers": [
+    2,
+    10
+   ],
+   "kills": [
+    19,
+    30
+   ]
+  },
+  "early": {
+   "10": {
+    "gold": -2651,
+    "xp": -1166,
+    "cs": -48,
+    "lanes": {
+     "Top": {
+      "gold": -292,
+      "xp": 109,
+      "cs": 2
+     },
+     "Jungle": {
+      "gold": -20,
+      "xp": 213,
+      "cs": -5
+     },
+     "Mid": {
+      "gold": 341,
+      "xp": 609,
+      "cs": -7
+     },
+     "ADC": {
+      "gold": -1858,
+      "xp": -920,
+      "cs": -41
+     },
+     "Support": {
+      "gold": -822,
+      "xp": -1177,
+      "cs": 3
+     }
+    }
+   },
+   "15": {
+    "gold": -4603,
+    "xp": -997,
+    "cs": -73,
+    "lanes": {
+     "Top": {
+      "gold": 508,
+      "xp": 69,
+      "cs": 8
+     },
+     "Jungle": {
+      "gold": 440,
+      "xp": 468,
+      "cs": -11
+     },
+     "Mid": {
+      "gold": -207,
+      "xp": 147,
+      "cs": -22
+     },
+     "ADC": {
+      "gold": -4073,
+      "xp": -1176,
+      "cs": -52
+     },
+     "Support": {
+      "gold": -1271,
+      "xp": -505,
+      "cs": 4
+     }
+    }
+   }
+  },
+  "ranks": {
+   "at": "2026-12-03T04:27:30+00:00",
+   "our": {
+    "Top": {
+     "flex": [
+      "DIAMOND",
+      "IV",
+      5,
+      51,
+      43
+     ],
+     "solo": [
+      "PLATINUM",
+      "III",
+      49,
+      16,
+      16
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      0,
+      423,
+      423
+     ],
+     "flex": [
+      "PLATINUM",
+      "II",
+      64,
+      174,
+      171
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      98,
+      190,
+      185
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      4,
+      100,
+      102
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "GOLD",
+      "I",
+      77,
+      16,
+      9
+     ],
+     "solo": [
+      "PLATINUM",
+      "IV",
+      0,
+      100,
+      104
+     ]
+    },
+    "Support": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      51,
+      85,
+      79
+     ],
+     "flex": [
+      "GOLD",
+      "IV",
+      63,
+      68,
+      80
+     ]
+    }
+   },
+   "enemy": {
+    "Top": {
+     "flex": [
+      "EMERALD",
+      "IV",
+      63,
+      103,
+      92
+     ],
+     "solo": [
+      "GOLD",
+      "I",
+      21,
+      8,
+      20
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "GOLD",
+      "III",
+      37,
+      5,
+      0
+     ],
+     "flex": [
+      "SILVER",
+      "IV",
+      75,
+      8,
+      5
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "PLATINUM",
+      "III",
+      17,
+      80,
+      81
+     ],
+     "flex": [
+      "GOLD",
+      "II",
+      60,
+      15,
+      13
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "PLATINUM",
+      "III",
+      89,
+      13,
+      13
+     ],
+     "solo": [
+      "EMERALD",
+      "III",
+      61,
+      32,
+      9
+     ]
+    },
+    "Support": {
+     "flex": [
+      "PLATINUM",
+      "II",
+      1,
+      12,
+      12
+     ],
+     "solo": [
+      "EMERALD",
+      "IV",
+      21,
+      44,
+      13
+     ]
+    }
+   }
+  }
+ },
+ {
+  "match_id": "EUW1_8062729548",
+  "source": "api",
+  "start_utc": "2026-12-01T19:47:58.294000+00:00",
+  "duration_min": 25.83,
+  "win": true,
+  "patch": "16.23",
+  "sub": "BoostHazard",
+  "our": [
+   {
+    "role": "Top",
+    "champion": "TahmKench",
+    "player": "Durtyweedz",
+    "kills": 5,
+    "deaths": 3,
+    "assists": 7,
+    "cs": 187,
+    "gold": 10740,
+    "damage": 17684,
+    "vision": 13,
+    "first_blood": false
+   },
+   {
+    "role": "Jungle",
+    "champion": "Shyvana",
+    "player": "Kiskill",
+    "kills": 10,
+    "deaths": 4,
+    "assists": 7,
+    "cs": 206,
+    "gold": 14139,
+    "damage": 20583,
+    "vision": 51,
+    "first_blood": false
+   },
+   {
+    "role": "Mid",
+    "champion": "Vi",
+    "player": "Eoden974",
+    "kills": 9,
+    "deaths": 9,
+    "assists": 10,
+    "cs": 142,
+    "gold": 10532,
+    "damage": 21679,
+    "vision": 20,
+    "first_blood": false
+   },
+   {
+    "role": "ADC",
+    "champion": "Velkoz",
+    "player": "BoostHazard",
+    "sub": true,
+    "kills": 5,
+    "deaths": 2,
+    "assists": 9,
+    "cs": 219,
+    "gold": 12187,
+    "damage": 17328,
+    "vision": 17,
+    "first_blood": false
+   },
+   {
+    "role": "Support",
+    "champion": "Seraphine",
+    "player": "Andorian",
+    "kills": 4,
+    "deaths": 7,
+    "assists": 16,
+    "cs": 30,
+    "gold": 8884,
+    "damage": 9424,
+    "vision": 60,
+    "first_blood": false
+   }
+  ],
+  "enemy": [
+   {
+    "role": "Top",
+    "champion": "Jax"
+   },
+   {
+    "role": "Jungle",
+    "champion": "LeeSin"
+   },
+   {
+    "role": "Mid",
+    "champion": "Viktor"
+   },
+   {
+    "role": "ADC",
+    "champion": "Lissandra"
+   },
+   {
+    "role": "Support",
+    "champion": "Pantheon"
+   }
+  ],
+  "our_bans": [
+   "Locke",
+   "Yasuo",
+   "Graves",
+   "Gwen",
+   "Pyke"
+  ],
+  "enemy_bans": [
+   "Locke",
+   "Morgana",
+   "Yunara",
+   "Irelia"
+  ],
+  "objectives": {
+   "first_blood": false,
+   "first_tower": false,
+   "first_dragon": false,
+   "dragons": [
+    1,
+    2
+   ],
+   "barons": [
+    1,
+    0
+   ],
+   "towers": [
+    7,
+    5
+   ],
+   "kills": [
+    33,
+    22
+   ]
+  },
+  "early": {
+   "10": {
+    "gold": 2488,
+    "xp": 2187,
+    "cs": 49,
+    "lanes": {
+     "Top": {
+      "gold": -282,
+      "xp": -42,
+      "cs": 6
+     },
+     "Jungle": {
+      "gold": 1016,
+      "xp": 1115,
+      "cs": 24
+     },
+     "Mid": {
+      "gold": 206,
+      "xp": 41,
+      "cs": -12
+     },
+     "ADC": {
+      "gold": 1140,
+      "xp": 732,
+      "cs": 29
+     },
+     "Support": {
+      "gold": 408,
+      "xp": 341,
+      "cs": 2
+     }
+    }
+   },
+   "15": {
+    "gold": 664,
+    "xp": -1228,
+    "cs": 41,
+    "lanes": {
+     "Top": {
+      "gold": -388,
+      "xp": -861,
+      "cs": 21
+     },
+     "Jungle": {
+      "gold": -499,
+      "xp": -376,
+      "cs": 8
+     },
+     "Mid": {
+      "gold": -31,
+      "xp": -1402,
+      "cs": -38
+     },
+     "ADC": {
+      "gold": 1313,
+      "xp": 527,
+      "cs": 45
+     },
+     "Support": {
+      "gold": 269,
+      "xp": 884,
+      "cs": 5
+     }
+    }
+   }
+  },
+  "ranks": {
+   "at": "2026-12-03T04:27:30+00:00",
+   "our": {
+    "Top": {
+     "flex": [
+      "DIAMOND",
+      "IV",
+      5,
+      51,
+      43
+     ],
+     "solo": [
+      "PLATINUM",
+      "III",
+      49,
+      16,
+      16
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      0,
+      423,
+      423
+     ],
+     "flex": [
+      "PLATINUM",
+      "II",
+      64,
+      174,
+      171
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      98,
+      190,
+      185
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      4,
+      100,
+      102
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "GOLD",
+      "I",
+      77,
+      16,
+      9
+     ],
+     "solo": [
+      "PLATINUM",
+      "IV",
+      0,
+      100,
+      104
+     ]
+    },
+    "Support": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      51,
+      85,
+      79
+     ],
+     "flex": [
+      "GOLD",
+      "IV",
+      63,
+      68,
+      80
+     ]
+    }
+   },
+   "enemy": {
+    "Top": {
+     "flex": [
+      "GOLD",
+      "IV",
+      0,
+      2,
+      5
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "I",
+      83,
+      39,
+      31
+     ],
+     "flex": [
+      "EMERALD",
+      "II",
+      21,
+      132,
+      131
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "PLATINUM",
+      "III",
+      66,
+      122,
+      128
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      38,
+      237,
+      226
+     ]
+    },
+    "ADC": {
+     "solo": [
+      "GOLD",
+      "II",
+      30,
+      3,
+      4
+     ],
+     "flex": [
+      "EMERALD",
+      "III",
+      68,
+      37,
+      35
+     ]
+    },
+    "Support": {
+     "flex": [
+      "EMERALD",
+      "IV",
+      88,
+      34,
+      35
+     ]
+    }
+   }
+  }
+ },
+ {
+  "match_id": "EUW1_8062760363",
+  "source": "api",
+  "start_utc": "2026-12-01T20:20:33.888000+00:00",
+  "duration_min": 41.12,
+  "win": true,
+  "patch": "16.23",
+  "sub": "BoostHazard",
+  "our": [
+   {
+    "role": "Top",
+    "champion": "TahmKench",
+    "player": "Durtyweedz",
+    "kills": 19,
+    "deaths": 7,
+    "assists": 13,
+    "cs": 207,
+    "gold": 19877,
+    "damage": 65671,
+    "vision": 29,
+    "first_blood": true
+   },
+   {
+    "role": "Jungle",
+    "champion": "Trundle",
+    "player": "Kiskill",
+    "kills": 6,
+    "deaths": 8,
+    "assists": 21,
+    "cs": 303,
+    "gold": 18735,
+    "damage": 36994,
+    "vision": 71,
+    "first_blood": true
+   },
+   {
+    "role": "Mid",
+    "champion": "Brand",
+    "player": "Eoden974",
+    "kills": 14,
+    "deaths": 11,
+    "assists": 15,
+    "cs": 312,
+    "gold": 20450,
+    "damage": 85445,
+    "vision": 29,
+    "first_blood": false
+   },
+   {
+    "role": "ADC",
+    "champion": "Jhin",
+    "player": "BoostHazard",
+    "sub": true,
+    "kills": 8,
+    "deaths": 6,
+    "assists": 9,
+    "cs": 234,
+    "gold": 16278,
+    "damage": 30986,
+    "vision": 27,
+    "first_blood": false
+   },
+   {
+    "role": "Support",
+    "champion": "Soraka",
+    "player": "Andorian",
+    "kills": 1,
+    "deaths": 10,
+    "assists": 26,
+    "cs": 53,
+    "gold": 12131,
+    "damage": 11606,
+    "vision": 108,
+    "first_blood": false
+   }
+  ],
+  "enemy": [
+   {
+    "role": "Top",
+    "champion": "Olaf"
+   },
+   {
+    "role": "Jungle",
+    "champion": "Kayle"
+   },
+   {
+    "role": "Mid",
+    "champion": "Qiyana"
+   },
+   {
+    "role": "ADC",
+    "champion": "Swain"
+   },
+   {
+    "role": "Support",
+    "champion": "Poppy"
+   }
+  ],
+  "our_bans": [
+   "Pyke",
+   "Gwen",
+   "Locke",
+   "Yasuo",
+   "Graves"
+  ],
+  "enemy_bans": [
+   "Aatrox",
+   "AurelionSol",
+   "Locke",
+   "Yone",
+   "Sylas"
+  ],
+  "objectives": {
+   "first_blood": true,
+   "first_tower": true,
+   "first_dragon": true,
+   "dragons": [
+    2,
+    4
+   ],
+   "barons": [
+    1,
+    1
+   ],
+   "towers": [
+    12,
+    5
+   ],
+   "kills": [
+    48,
+    42
+   ]
+  },
+  "early": {
+   "10": {
+    "gold": 2808,
+    "xp": 2309,
+    "cs": 46,
+    "lanes": {
+     "Top": {
+      "gold": 1423,
+      "xp": 1275,
+      "cs": 11
+     },
+     "Jungle": {
+      "gold": 1001,
+      "xp": 415,
+      "cs": 14
+     },
+     "Mid": {
+      "gold": 914,
+      "xp": 994,
+      "cs": 33
+     },
+     "ADC": {
+      "gold": -749,
+      "xp": -535,
+      "cs": -18
+     },
+     "Support": {
+      "gold": 219,
+      "xp": 160,
+      "cs": 6
+     }
+    }
+   },
+   "15": {
+    "gold": 6363,
+    "xp": 4707,
+    "cs": 93,
+    "lanes": {
+     "Top": {
+      "gold": 2257,
+      "xp": 2290,
+      "cs": 32
+     },
+     "Jungle": {
+      "gold": 1473,
+      "xp": 908,
+      "cs": 16
+     },
+     "Mid": {
+      "gold": 2975,
+      "xp": 1697,
+      "cs": 52
+     },
+     "ADC": {
+      "gold": -405,
+      "xp": -484,
+      "cs": -14
+     },
+     "Support": {
+      "gold": 63,
+      "xp": 296,
+      "cs": 7
+     }
+    }
+   }
+  },
+  "ranks": {
+   "at": "2026-12-03T04:27:30+00:00",
+   "our": {
+    "Top": {
+     "flex": [
+      "DIAMOND",
+      "IV",
+      5,
+      51,
+      43
+     ],
+     "solo": [
+      "PLATINUM",
+      "III",
+      49,
+      16,
+      16
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      0,
+      423,
+      423
+     ],
+     "flex": [
+      "PLATINUM",
+      "II",
+      64,
+      174,
+      171
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      98,
+      190,
+      185
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      4,
+      100,
+      102
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "GOLD",
+      "I",
+      77,
+      16,
+      9
+     ],
+     "solo": [
+      "PLATINUM",
+      "IV",
+      0,
+      100,
+      104
+     ]
+    },
+    "Support": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      51,
+      85,
+      79
+     ],
+     "flex": [
+      "GOLD",
+      "IV",
+      63,
+      68,
+      80
+     ]
+    }
+   },
+   "enemy": {
+    "Top": {
+     "solo": [
+      "DIAMOND",
+      "IV",
+      57,
+      103,
+      63
+     ],
+     "flex": [
+      "DIAMOND",
+      "IV",
+      47,
+      91,
+      76
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "II",
+      81,
+      67,
+      79
+     ],
+     "flex": [
+      "DIAMOND",
+      "IV",
+      67,
+      130,
+      124
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "PLATINUM",
+      "IV",
+      0,
+      62,
+      53
+     ],
+     "flex": [
+      "SILVER",
+      "II",
+      19,
+      41,
+      47
+     ]
+    },
+    "ADC": {
+     "solo": [
+      "DIAMOND",
+      "III",
+      56,
+      92,
+      59
+     ],
+     "flex": [
+      "EMERALD",
+      "III",
+      11,
+      41,
+      25
+     ]
+    },
+    "Support": {
+     "solo": [
+      "BRONZE",
+      "I",
+      10,
+      21,
+      20
+     ],
+     "flex": [
+      "SILVER",
+      "I",
+      51,
+      87,
+      95
+     ]
+    }
+   }
+  }
+ },
+ {
+  "match_id": "EUW1_8062830452",
+  "source": "api",
+  "start_utc": "2026-12-01T21:11:14.475000+00:00",
+  "duration_min": 24.9,
+  "win": false,
+  "patch": "16.23",
+  "sub": "BoostHazard",
+  "our": [
+   {
+    "role": "Top",
+    "champion": "Fiora",
+    "player": "Durtyweedz",
+    "kills": 2,
+    "deaths": 10,
+    "assists": 2,
+    "cs": 132,
+    "gold": 7140,
+    "damage": 8536,
+    "vision": 20,
+    "first_blood": false
+   },
+   {
+    "role": "Jungle",
+    "champion": "Nocturne",
+    "player": "Kiskill",
+    "kills": 6,
+    "deaths": 6,
+    "assists": 2,
+    "cs": 162,
+    "gold": 11507,
+    "damage": 18384,
+    "vision": 25,
+    "first_blood": false
+   },
+   {
+    "role": "Mid",
+    "champion": "Blitzcrank",
+    "player": "Eoden974",
+    "kills": 3,
+    "deaths": 8,
+    "assists": 4,
+    "cs": 130,
+    "gold": 8018,
+    "damage": 11878,
+    "vision": 11,
+    "first_blood": false
+   },
+   {
+    "role": "ADC",
+    "champion": "Caitlyn",
+    "player": "BoostHazard",
+    "sub": true,
+    "kills": 0,
+    "deaths": 9,
+    "assists": 6,
+    "cs": 159,
+    "gold": 8149,
+    "damage": 10206,
+    "vision": 5,
+    "first_blood": false
+   },
+   {
+    "role": "Support",
+    "champion": "Lux",
+    "player": "Andorian",
+    "kills": 1,
+    "deaths": 8,
+    "assists": 6,
+    "cs": 82,
+    "gold": 7032,
+    "damage": 12112,
+    "vision": 47,
+    "first_blood": false
+   }
+  ],
+  "enemy": [
+   {
+    "role": "Top",
+    "champion": "Malphite"
+   },
+   {
+    "role": "Jungle",
+    "champion": "Nunu"
+   },
+   {
+    "role": "Mid",
+    "champion": "Smolder"
+   },
+   {
+    "role": "ADC",
+    "champion": "Jhin"
+   },
+   {
+    "role": "Support",
+    "champion": "Seraphine"
+   }
+  ],
+  "our_bans": [
+   "Locke",
+   "Pyke",
+   "Yasuo",
+   "Gwen",
+   "Graves"
+  ],
+  "enemy_bans": [
+   "Zed",
+   "Viego",
+   "Nasus",
+   "Pyke",
+   "Draven"
+  ],
+  "objectives": {
+   "first_blood": false,
+   "first_tower": false,
+   "first_dragon": false,
+   "dragons": [
+    0,
+    4
+   ],
+   "barons": [
+    0,
+    1
+   ],
+   "towers": [
+    0,
+    10
+   ],
+   "kills": [
+    12,
+    41
+   ]
+  },
+  "early": {
+   "10": {
+    "gold": -3191,
+    "xp": -3306,
+    "cs": -6,
+    "lanes": {
+     "Top": {
+      "gold": -514,
+      "xp": -1121,
+      "cs": 3
+     },
+     "Jungle": {
+      "gold": -714,
+      "xp": -943,
+      "cs": -13
+     },
+     "Mid": {
+      "gold": -741,
+      "xp": -627,
+      "cs": -27
+     },
+     "ADC": {
+      "gold": -1147,
+      "xp": -485,
+      "cs": 4
+     },
+     "Support": {
+      "gold": -75,
+      "xp": -130,
+      "cs": 27
+     }
+    }
+   },
+   "15": {
+    "gold": -8144,
+    "xp": -9603,
+    "cs": -61,
+    "lanes": {
+     "Top": {
+      "gold": -2192,
+      "xp": -4386,
+      "cs": -25
+     },
+     "Jungle": {
+      "gold": -1327,
+      "xp": -2334,
+      "cs": -28
+     },
+     "Mid": {
+      "gold": -1102,
+      "xp": -808,
+      "cs": -34
+     },
+     "ADC": {
+      "gold": -2870,
+      "xp": -1623,
+      "cs": -16
+     },
+     "Support": {
+      "gold": -653,
+      "xp": -452,
+      "cs": 42
+     }
+    }
+   }
+  },
+  "ranks": {
+   "at": "2026-12-03T04:27:30+00:00",
+   "our": {
+    "Top": {
+     "flex": [
+      "DIAMOND",
+      "IV",
+      5,
+      51,
+      43
+     ],
+     "solo": [
+      "PLATINUM",
+      "III",
+      49,
+      16,
+      16
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      0,
+      423,
+      423
+     ],
+     "flex": [
+      "PLATINUM",
+      "II",
+      64,
+      174,
+      171
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      98,
+      190,
+      185
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      4,
+      100,
+      102
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "GOLD",
+      "I",
+      77,
+      16,
+      9
+     ],
+     "solo": [
+      "PLATINUM",
+      "IV",
+      0,
+      100,
+      104
+     ]
+    },
+    "Support": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      51,
+      85,
+      79
+     ],
+     "flex": [
+      "GOLD",
+      "IV",
+      63,
+      68,
+      80
+     ]
+    }
+   },
+   "enemy": {
+    "Top": {
+     "solo": [
+      "EMERALD",
+      "I",
+      36,
+      111,
+      103
+     ],
+     "flex": [
+      "DIAMOND",
+      "IV",
+      35,
+      136,
+      126
+     ]
+    },
+    "Jungle": {
+     "flex": [
+      "EMERALD",
+      "IV",
+      1,
+      17,
+      8
+     ],
+     "solo": [
+      "PLATINUM",
+      "I",
+      54,
+      21,
+      18
+     ]
+    },
+    "Mid": {
+     "flex": [
+      "GOLD",
+      "II",
+      5,
+      5,
+      3
+     ],
+     "solo": [
+      "DIAMOND",
+      "IV",
+      46,
+      82,
+      72
+     ]
+    },
+    "ADC": {
+     "solo": [
+      "SILVER",
+      "I",
+      11,
+      10,
+      8
+     ],
+     "flex": [
+      "EMERALD",
+      "III",
+      47,
+      83,
+      75
+     ]
+    },
+    "Support": {
+     "flex": [
+      "PLATINUM",
+      "III",
+      42,
+      127,
+      111
+     ],
+     "solo": [
+      "GOLD",
+      "I",
+      78,
+      25,
+      22
+     ]
+    }
+   }
+  }
+ },
+ {
+  "match_id": "EUW1_8062884717",
+  "source": "api",
+  "start_utc": "2026-12-01T21:40:04.311000+00:00",
+  "duration_min": 30.42,
+  "win": false,
+  "patch": "16.23",
+  "sub": "BoostHazard",
+  "our": [
+   {
+    "role": "Top",
+    "champion": "Fiora",
+    "player": "Durtyweedz",
+    "kills": 4,
+    "deaths": 8,
+    "assists": 2,
+    "cs": 222,
+    "gold": 10738,
+    "damage": 31022,
+    "vision": 25,
+    "first_blood": false
+   },
+   {
+    "role": "Jungle",
+    "champion": "Volibear",
+    "player": "Kiskill",
+    "kills": 2,
+    "deaths": 7,
+    "assists": 10,
+    "cs": 211,
+    "gold": 11690,
+    "damage": 9997,
+    "vision": 41,
+    "first_blood": false
+   },
+   {
+    "role": "Mid",
+    "champion": "Mel",
+    "player": "Eoden974",
+    "kills": 9,
+    "deaths": 7,
+    "assists": 6,
+    "cs": 200,
+    "gold": 10821,
+    "damage": 20994,
+    "vision": 21,
+    "first_blood": false
+   },
+   {
+    "role": "ADC",
+    "champion": "Velkoz",
+    "player": "BoostHazard",
+    "sub": true,
+    "kills": 10,
+    "deaths": 7,
+    "assists": 7,
+    "cs": 177,
+    "gold": 11970,
+    "damage": 28466,
+    "vision": 15,
+    "first_blood": false
+   },
+   {
+    "role": "Support",
+    "champion": "Morgana",
+    "player": "Andorian",
+    "kills": 3,
+    "deaths": 10,
+    "assists": 14,
+    "cs": 58,
+    "gold": 9787,
+    "damage": 16797,
+    "vision": 72,
+    "first_blood": false
+   }
+  ],
+  "enemy": [
+   {
+    "role": "Top",
+    "champion": "Sion"
+   },
+   {
+    "role": "Jungle",
+    "champion": "Vi"
+   },
+   {
+    "role": "Mid",
+    "champion": "Kassadin"
+   },
+   {
+    "role": "ADC",
+    "champion": "Jhin"
+   },
+   {
+    "role": "Support",
+    "champion": "Thresh"
+   }
+  ],
+  "our_bans": [
+   "Yasuo",
+   "Locke",
+   "Gwen",
+   "Graves",
+   "Pyke"
+  ],
+  "enemy_bans": [
+   "Seraphine",
+   "Darius",
+   "Viego",
+   "Yasuo",
+   "Yunara"
+  ],
+  "objectives": {
+   "first_blood": false,
+   "first_tower": true,
+   "first_dragon": true,
+   "dragons": [
+    2,
+    2
+   ],
+   "barons": [
+    0,
+    0
+   ],
+   "towers": [
+    4,
+    10
+   ],
+   "kills": [
+    28,
+    39
+   ]
+  },
+  "early": {
+   "10": {
+    "gold": 2548,
+    "xp": 2362,
+    "cs": 83,
+    "lanes": {
+     "Top": {
+      "gold": 1297,
+      "xp": 285,
+      "cs": 21
+     },
+     "Jungle": {
+      "gold": 245,
+      "xp": 989,
+      "cs": 23
+     },
+     "Mid": {
+      "gold": 523,
+      "xp": 74,
+      "cs": 24
+     },
+     "ADC": {
+      "gold": 25,
+      "xp": -337,
+      "cs": 1
+     },
+     "Support": {
+      "gold": 458,
+      "xp": 1351,
+      "cs": 14
+     }
+    }
+   },
+   "15": {
+    "gold": 4113,
+    "xp": 2149,
+    "cs": 90,
+    "lanes": {
+     "Top": {
+      "gold": 2014,
+      "xp": 1206,
+      "cs": 36
+     },
+     "Jungle": {
+      "gold": 76,
+      "xp": -501,
+      "cs": 4
+     },
+     "Mid": {
+      "gold": 453,
+      "xp": 371,
+      "cs": 30
+     },
+     "ADC": {
+      "gold": 423,
+      "xp": -49,
+      "cs": 2
+     },
+     "Support": {
+      "gold": 1147,
+      "xp": 1122,
+      "cs": 18
+     }
+    }
+   }
+  },
+  "ranks": {
+   "at": "2026-12-03T04:27:30+00:00",
+   "our": {
+    "Top": {
+     "flex": [
+      "DIAMOND",
+      "IV",
+      5,
+      51,
+      43
+     ],
+     "solo": [
+      "PLATINUM",
+      "III",
+      49,
+      16,
+      16
+     ]
+    },
+    "Jungle": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      0,
+      423,
+      423
+     ],
+     "flex": [
+      "PLATINUM",
+      "II",
+      64,
+      174,
+      171
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      98,
+      190,
+      185
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      4,
+      100,
+      102
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "GOLD",
+      "I",
+      77,
+      16,
+      9
+     ],
+     "solo": [
+      "PLATINUM",
+      "IV",
+      0,
+      100,
+      104
+     ]
+    },
+    "Support": {
+     "solo": [
+      "EMERALD",
+      "IV",
+      51,
+      85,
+      79
+     ],
+     "flex": [
+      "GOLD",
+      "IV",
+      63,
+      68,
+      80
+     ]
+    }
+   },
+   "enemy": {
+    "Top": {
+     "solo": [
+      "PLATINUM",
+      "II",
+      24,
+      146,
+      148
+     ],
+     "flex": [
+      "PLATINUM",
+      "II",
+      22,
+      95,
+      84
+     ]
+    },
+    "Jungle": {
+     "flex": [
+      "PLATINUM",
+      "IV",
+      38,
+      103,
+      102
+     ],
+     "solo": [
+      "GOLD",
+      "I",
+      1,
+      259,
+      251
+     ]
+    },
+    "Mid": {
+     "solo": [
+      "EMERALD",
+      "I",
+      61,
+      115,
+      101
+     ],
+     "flex": [
+      "EMERALD",
+      "II",
+      92,
+      88,
+      82
+     ]
+    },
+    "ADC": {
+     "flex": [
+      "EMERALD",
+      "IV",
+      82,
+      93,
+      91
+     ],
+     "solo": [
+      "PLATINUM",
+      "I",
+      93,
+      244,
+      228
+     ]
+    },
+    "Support": {
+     "solo": [
+      "EMERALD",
+      "I",
+      75,
+      319,
+      287
+     ],
+     "flex": [
+      "EMERALD",
+      "IV",
+      61,
+      104,
+      97
+     ]
+    }
+   }
+  }
  }
 ]
