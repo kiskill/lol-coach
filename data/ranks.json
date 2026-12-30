@@ -1030,5 +1030,91 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "at": "2026-12-30T12:24:56+00:00",
+  "players": {
+   "Durtyweedz": {
+    "solo": [
+     "PLATINUM",
+     "III",
+     49,
+     16,
+     16
+    ],
+    "flex": [
+     "EMERALD",
+     "I",
+     50,
+     54,
+     50
+    ]
+   },
+   "Kiskill": {
+    "solo": [
+     "PLATINUM",
+     "III",
+     98,
+     431,
+     440
+    ],
+    "flex": [
+     "PLATINUM",
+     "II",
+     39,
+     185,
+     183
+    ]
+   },
+   "Eoden974": {
+    "flex": [
+     "EMERALD",
+     "IV",
+     0,
+     115,
+     120
+    ],
+    "solo": [
+     "EMERALD",
+     "IV",
+     38,
+     202,
+     199
+    ]
+   },
+   "Andorian": {
+    "flex": [
+     "GOLD",
+     "IV",
+     94,
+     81,
+     91
+    ],
+    "solo": [
+     "EMERALD",
+     "IV",
+     30,
+     85,
+     80
+    ]
+   },
+   "ChUck NoUb": {
+    "solo": [
+     "BRONZE",
+     "I",
+     61,
+     5,
+     6
+    ],
+    "flex": [
+     "GOLD",
+     "IV",
+     94,
+     58,
+     55
+    ]
+   }
+  }
  }
 ]
